@@ -1,0 +1,19 @@
+--- RandomForest 模型评估报告 ---
+Thu Aug 14 13:02:54 2025
+
+分类报告:
+                precision    recall  f1-score   support
+
+      additive    0.70889   0.91105   0.79735      4036
+  antagonistic    0.89116   0.30115   0.45017       435
+no_interaction    0.75271   0.48561   0.59035      2432
+
+      accuracy                        0.72273      6903
+     macro avg    0.78425   0.56594   0.61263      6903
+  weighted avg    0.73581   0.72273   0.70255      6903
+
+
+混淆矩阵:
+[[3677   13  346]
+ [ 262  131   42]
+ [1248    3 1181]]

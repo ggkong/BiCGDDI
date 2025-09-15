@@ -1,0 +1,1341 @@
+A_Drug_ID,A_Drug_Name,B_Drug_ID,B_Drug_Name
+D0097,Apomorphine,D0067,Amisulpride
+D0212,Bromocriptine,D0067,Amisulpride
+D0228,Cabergoline,D0067,Amisulpride
+D0918,Levodopa,D0067,Amisulpride
+D1255,Pergolide,D0067,Amisulpride
+D1325,Pramipexole,D0067,Amisulpride
+D1427,Ropinirole,D0067,Amisulpride
+D1431,Rotigotine,D0067,Amisulpride
+D0212,Bromocriptine,D1046,Metoclopramide
+D0228,Cabergoline,D1046,Metoclopramide
+D0575,Entacapone,D1046,Metoclopramide
+D1046,Metoclopramide,D0918,Levodopa
+D1046,Metoclopramide,D1182,Opicapone
+D1046,Metoclopramide,D1431,Rotigotine
+D1255,Pergolide,D1046,Metoclopramide
+D1604,Tolcapone,D1046,Metoclopramide
+D1325,Pramipexole,D1046,Metoclopramide
+D1427,Ropinirole,D1046,Metoclopramide
+D1677,Valproic acid,D0072,Amoxapine
+D1677,Valproic acid,D0446,Desipramine
+D1677,Valproic acid,D1361,Protriptyline
+D1677,Valproic acid,D0068,Amitriptyline
+D1677,Valproic acid,D0525,Doxepin
+D1677,Valproic acid,D0795,Imipramine
+D1677,Valproic acid,D1158,Nortriptyline
+D1677,Valproic acid,D1647,Trimipramine
+D0037,Alimemazine,D1182,Opicapone
+D0037,Alimemazine,D1431,Rotigotine
+D0067,Amisulpride,D1182,Opicapone
+D0072,Amoxapine,D0212,Bromocriptine
+D0072,Amoxapine,D0918,Levodopa
+D0072,Amoxapine,D1182,Opicapone
+D0072,Amoxapine,D1255,Pergolide
+D0072,Amoxapine,D1431,Rotigotine
+D0105,Aripiprazole,D1182,Opicapone
+D0105,Aripiprazole,D1431,Rotigotine
+D0112,Asenapine,D1182,Opicapone
+D0202,Brexpiprazole,D1182,Opicapone
+D0212,Bromocriptine,D0037,Alimemazine
+D0212,Bromocriptine,D0105,Aripiprazole
+D0212,Bromocriptine,D0112,Asenapine
+D0212,Bromocriptine,D0202,Brexpiprazole
+D0212,Bromocriptine,D0791,Iloperidone
+D0212,Bromocriptine,D0959,Lumateperone
+D0212,Bromocriptine,D0961,Lurasidone
+D0212,Bromocriptine,D1026,Methotrimeprazine
+D0212,Bromocriptine,D1084,Molindone
+D0212,Bromocriptine,D1215,Paliperidone
+D0212,Bromocriptine,D1368,Quetiapine
+D0212,Bromocriptine,D1576,Thiothixene
+D0228,Cabergoline,D0037,Alimemazine
+D0228,Cabergoline,D0072,Amoxapine
+D0228,Cabergoline,D0112,Asenapine
+D0228,Cabergoline,D0202,Brexpiprazole
+D0228,Cabergoline,D0324,Chlorpromazine
+D0228,Cabergoline,D0535,Droperidol
+D0228,Cabergoline,D0678,Fluphenazine
+D0228,Cabergoline,D0791,Iloperidone
+D0228,Cabergoline,D0957,Loxapine
+D0228,Cabergoline,D0959,Lumateperone
+D0228,Cabergoline,D0961,Lurasidone
+D0228,Cabergoline,D1010,Mesoridazine
+D0228,Cabergoline,D1019,Methdilazine
+D0228,Cabergoline,D1026,Methotrimeprazine
+D0228,Cabergoline,D1084,Molindone
+D0228,Cabergoline,D1215,Paliperidone
+D0228,Cabergoline,D1292,Pimozide
+D0228,Cabergoline,D1346,Prochlorperazine
+D0228,Cabergoline,D1351,Promazine
+D0228,Cabergoline,D1352,Promethazine
+D0228,Cabergoline,D1355,Propiomazine
+D0228,Cabergoline,D1572,Thiethylperazine
+D0228,Cabergoline,D1574,Thioridazine
+D0228,Cabergoline,D1576,Thiothixene
+D0228,Cabergoline,D1637,Trifluoperazine
+D0228,Cabergoline,D1638,Triflupromazine
+D0324,Chlorpromazine,D0575,Entacapone
+D0324,Chlorpromazine,D0918,Levodopa
+D0324,Chlorpromazine,D1182,Opicapone
+D0324,Chlorpromazine,D1255,Pergolide
+D0324,Chlorpromazine,D1431,Rotigotine
+D0370,Clozapine,D0212,Bromocriptine
+D0370,Clozapine,D0918,Levodopa
+D0370,Clozapine,D1182,Opicapone
+D0370,Clozapine,D1431,Rotigotine
+D0535,Droperidol,D0212,Bromocriptine
+D0535,Droperidol,D0575,Entacapone
+D0535,Droperidol,D0918,Levodopa
+D0535,Droperidol,D1182,Opicapone
+D0535,Droperidol,D1255,Pergolide
+D0535,Droperidol,D1431,Rotigotine
+D0575,Entacapone,D0037,Alimemazine
+D0575,Entacapone,D0067,Amisulpride
+D0575,Entacapone,D0072,Amoxapine
+D0575,Entacapone,D0105,Aripiprazole
+D0575,Entacapone,D0112,Asenapine
+D0575,Entacapone,D0202,Brexpiprazole
+D0575,Entacapone,D0678,Fluphenazine
+D0575,Entacapone,D0750,Haloperidol
+D0575,Entacapone,D0791,Iloperidone
+D0575,Entacapone,D0959,Lumateperone
+D0575,Entacapone,D0961,Lurasidone
+D0575,Entacapone,D1010,Mesoridazine
+D0575,Entacapone,D1019,Methdilazine
+D0575,Entacapone,D1026,Methotrimeprazine
+D0575,Entacapone,D1084,Molindone
+D0575,Entacapone,D1215,Paliperidone
+D0575,Entacapone,D1257,Perphenazine
+D0575,Entacapone,D1352,Promethazine
+D0575,Entacapone,D1355,Propiomazine
+D0575,Entacapone,D1574,Thioridazine
+D0575,Entacapone,D1576,Thiothixene
+D0575,Entacapone,D1637,Trifluoperazine
+D0575,Entacapone,D1638,Triflupromazine
+D0678,Fluphenazine,D0212,Bromocriptine
+D0678,Fluphenazine,D0918,Levodopa
+D0678,Fluphenazine,D1182,Opicapone
+D0678,Fluphenazine,D1255,Pergolide
+D0678,Fluphenazine,D1431,Rotigotine
+D0750,Haloperidol,D0212,Bromocriptine
+D0750,Haloperidol,D0918,Levodopa
+D0750,Haloperidol,D1182,Opicapone
+D0750,Haloperidol,D1255,Pergolide
+D0750,Haloperidol,D1431,Rotigotine
+D0791,Iloperidone,D1182,Opicapone
+D0791,Iloperidone,D1431,Rotigotine
+D0918,Levodopa,D0037,Alimemazine
+D0918,Levodopa,D0105,Aripiprazole
+D0918,Levodopa,D0112,Asenapine
+D0918,Levodopa,D0202,Brexpiprazole
+D0918,Levodopa,D0791,Iloperidone
+D0918,Levodopa,D0959,Lumateperone
+D0918,Levodopa,D0961,Lurasidone
+D0918,Levodopa,D1026,Methotrimeprazine
+D0918,Levodopa,D1084,Molindone
+D0918,Levodopa,D1215,Paliperidone
+D0918,Levodopa,D1576,Thiothixene
+D0957,Loxapine,D0212,Bromocriptine
+D0957,Loxapine,D0575,Entacapone
+D0957,Loxapine,D0918,Levodopa
+D0957,Loxapine,D1182,Opicapone
+D0957,Loxapine,D1255,Pergolide
+D0957,Loxapine,D1325,Pramipexole
+D0957,Loxapine,D1431,Rotigotine
+D0959,Lumateperone,D1182,Opicapone
+D0961,Lurasidone,D1182,Opicapone
+D1010,Mesoridazine,D0212,Bromocriptine
+D1010,Mesoridazine,D0918,Levodopa
+D1010,Mesoridazine,D1182,Opicapone
+D1010,Mesoridazine,D1255,Pergolide
+D1010,Mesoridazine,D1431,Rotigotine
+D1019,Methdilazine,D0212,Bromocriptine
+D1019,Methdilazine,D0918,Levodopa
+D1019,Methdilazine,D1182,Opicapone
+D1019,Methdilazine,D1255,Pergolide
+D1019,Methdilazine,D1431,Rotigotine
+D1026,Methotrimeprazine,D1182,Opicapone
+D1026,Methotrimeprazine,D1431,Rotigotine
+D1084,Molindone,D1182,Opicapone
+D1084,Molindone,D1431,Rotigotine
+D1166,Olanzapine,D0212,Bromocriptine
+D1166,Olanzapine,D0918,Levodopa
+D1166,Olanzapine,D1182,Opicapone
+D1166,Olanzapine,D1431,Rotigotine
+D1215,Paliperidone,D1182,Opicapone
+D1215,Paliperidone,D1431,Rotigotine
+D1255,Pergolide,D0037,Alimemazine
+D1255,Pergolide,D0105,Aripiprazole
+D1255,Pergolide,D0112,Asenapine
+D1255,Pergolide,D0202,Brexpiprazole
+D1255,Pergolide,D0791,Iloperidone
+D1255,Pergolide,D0959,Lumateperone
+D1255,Pergolide,D0961,Lurasidone
+D1255,Pergolide,D1026,Methotrimeprazine
+D1255,Pergolide,D1084,Molindone
+D1255,Pergolide,D1215,Paliperidone
+D1255,Pergolide,D1576,Thiothixene
+D1257,Perphenazine,D0212,Bromocriptine
+D1257,Perphenazine,D0918,Levodopa
+D1257,Perphenazine,D1182,Opicapone
+D1257,Perphenazine,D1255,Pergolide
+D1257,Perphenazine,D1431,Rotigotine
+D1292,Pimozide,D0212,Bromocriptine
+D1292,Pimozide,D0918,Levodopa
+D1292,Pimozide,D1182,Opicapone
+D1292,Pimozide,D1255,Pergolide
+D1292,Pimozide,D1431,Rotigotine
+D1325,Pramipexole,D0072,Amoxapine
+D1325,Pramipexole,D0112,Asenapine
+D1325,Pramipexole,D0202,Brexpiprazole
+D1325,Pramipexole,D0324,Chlorpromazine
+D1325,Pramipexole,D0678,Fluphenazine
+D1325,Pramipexole,D0750,Haloperidol
+D1325,Pramipexole,D0791,Iloperidone
+D1325,Pramipexole,D0959,Lumateperone
+D1325,Pramipexole,D0961,Lurasidone
+D1325,Pramipexole,D1010,Mesoridazine
+D1325,Pramipexole,D1019,Methdilazine
+D1325,Pramipexole,D1026,Methotrimeprazine
+D1325,Pramipexole,D1084,Molindone
+D1325,Pramipexole,D1215,Paliperidone
+D1325,Pramipexole,D1257,Perphenazine
+D1325,Pramipexole,D1292,Pimozide
+D1325,Pramipexole,D1351,Promazine
+D1325,Pramipexole,D1355,Propiomazine
+D1325,Pramipexole,D1574,Thioridazine
+D1325,Pramipexole,D1576,Thiothixene
+D1325,Pramipexole,D1637,Trifluoperazine
+D1346,Prochlorperazine,D0212,Bromocriptine
+D1346,Prochlorperazine,D0575,Entacapone
+D1346,Prochlorperazine,D0918,Levodopa
+D1346,Prochlorperazine,D1182,Opicapone
+D1346,Prochlorperazine,D1255,Pergolide
+D1346,Prochlorperazine,D1431,Rotigotine
+D1351,Promazine,D0212,Bromocriptine
+D1351,Promazine,D0575,Entacapone
+D1351,Promazine,D0918,Levodopa
+D1351,Promazine,D1182,Opicapone
+D1351,Promazine,D1255,Pergolide
+D1351,Promazine,D1431,Rotigotine
+D1352,Promethazine,D0212,Bromocriptine
+D1352,Promethazine,D0918,Levodopa
+D1352,Promethazine,D1182,Opicapone
+D1352,Promethazine,D1255,Pergolide
+D1352,Promethazine,D1431,Rotigotine
+D1355,Propiomazine,D0212,Bromocriptine
+D1355,Propiomazine,D0918,Levodopa
+D1355,Propiomazine,D1182,Opicapone
+D1355,Propiomazine,D1255,Pergolide
+D1355,Propiomazine,D1431,Rotigotine
+D1368,Quetiapine,D1182,Opicapone
+D1368,Quetiapine,D1431,Rotigotine
+D1413,Risperidone,D0918,Levodopa
+D1413,Risperidone,D1182,Opicapone
+D1413,Risperidone,D1431,Rotigotine
+D1427,Ropinirole,D0037,Alimemazine
+D1427,Ropinirole,D0072,Amoxapine
+D1427,Ropinirole,D0112,Asenapine
+D1427,Ropinirole,D0202,Brexpiprazole
+D1427,Ropinirole,D0324,Chlorpromazine
+D1427,Ropinirole,D0535,Droperidol
+D1427,Ropinirole,D0678,Fluphenazine
+D1427,Ropinirole,D0750,Haloperidol
+D1427,Ropinirole,D0791,Iloperidone
+D1427,Ropinirole,D0957,Loxapine
+D1427,Ropinirole,D0959,Lumateperone
+D1427,Ropinirole,D0961,Lurasidone
+D1427,Ropinirole,D1010,Mesoridazine
+D1427,Ropinirole,D1019,Methdilazine
+D1427,Ropinirole,D1026,Methotrimeprazine
+D1427,Ropinirole,D1084,Molindone
+D1427,Ropinirole,D1215,Paliperidone
+D1427,Ropinirole,D1257,Perphenazine
+D1427,Ropinirole,D1292,Pimozide
+D1427,Ropinirole,D1351,Promazine
+D1427,Ropinirole,D1355,Propiomazine
+D1427,Ropinirole,D1572,Thiethylperazine
+D1427,Ropinirole,D1574,Thioridazine
+D1427,Ropinirole,D1576,Thiothixene
+D1427,Ropinirole,D1637,Trifluoperazine
+D1427,Ropinirole,D1638,Triflupromazine
+D1431,Rotigotine,D0112,Asenapine
+D1431,Rotigotine,D0202,Brexpiprazole
+D1431,Rotigotine,D0959,Lumateperone
+D1431,Rotigotine,D0961,Lurasidone
+D1572,Thiethylperazine,D0212,Bromocriptine
+D1572,Thiethylperazine,D0575,Entacapone
+D1572,Thiethylperazine,D0918,Levodopa
+D1572,Thiethylperazine,D1182,Opicapone
+D1572,Thiethylperazine,D1255,Pergolide
+D1572,Thiethylperazine,D1325,Pramipexole
+D1572,Thiethylperazine,D1431,Rotigotine
+D1574,Thioridazine,D0212,Bromocriptine
+D1574,Thioridazine,D0918,Levodopa
+D1574,Thioridazine,D1182,Opicapone
+D1574,Thioridazine,D1255,Pergolide
+D1574,Thioridazine,D1431,Rotigotine
+D1576,Thiothixene,D1182,Opicapone
+D1576,Thiothixene,D1431,Rotigotine
+D1604,Tolcapone,D0037,Alimemazine
+D1604,Tolcapone,D0067,Amisulpride
+D1604,Tolcapone,D0072,Amoxapine
+D1604,Tolcapone,D0105,Aripiprazole
+D1604,Tolcapone,D0112,Asenapine
+D1604,Tolcapone,D0202,Brexpiprazole
+D1604,Tolcapone,D0324,Chlorpromazine
+D1604,Tolcapone,D0370,Clozapine
+D1604,Tolcapone,D0535,Droperidol
+D1604,Tolcapone,D0678,Fluphenazine
+D1604,Tolcapone,D0750,Haloperidol
+D1604,Tolcapone,D0791,Iloperidone
+D1604,Tolcapone,D0957,Loxapine
+D1604,Tolcapone,D0959,Lumateperone
+D1604,Tolcapone,D0961,Lurasidone
+D1604,Tolcapone,D1010,Mesoridazine
+D1604,Tolcapone,D1019,Methdilazine
+D1604,Tolcapone,D1026,Methotrimeprazine
+D1604,Tolcapone,D1084,Molindone
+D1604,Tolcapone,D1166,Olanzapine
+D1604,Tolcapone,D1215,Paliperidone
+D1604,Tolcapone,D1292,Pimozide
+D1604,Tolcapone,D1346,Prochlorperazine
+D1604,Tolcapone,D1351,Promazine
+D1604,Tolcapone,D1352,Promethazine
+D1604,Tolcapone,D1355,Propiomazine
+D1604,Tolcapone,D1413,Risperidone
+D1604,Tolcapone,D1572,Thiethylperazine
+D1604,Tolcapone,D1576,Thiothixene
+D1604,Tolcapone,D1637,Trifluoperazine
+D1604,Tolcapone,D1638,Triflupromazine
+D1637,Trifluoperazine,D0212,Bromocriptine
+D1637,Trifluoperazine,D0918,Levodopa
+D1637,Trifluoperazine,D1182,Opicapone
+D1637,Trifluoperazine,D1255,Pergolide
+D1637,Trifluoperazine,D1431,Rotigotine
+D1638,Triflupromazine,D0918,Levodopa
+D1638,Triflupromazine,D1182,Opicapone
+D1638,Triflupromazine,D1255,Pergolide
+D1638,Triflupromazine,D1431,Rotigotine
+D1726,Ziprasidone,D0212,Bromocriptine
+D1726,Ziprasidone,D0228,Cabergoline
+D1726,Ziprasidone,D0575,Entacapone
+D1726,Ziprasidone,D0918,Levodopa
+D1726,Ziprasidone,D1182,Opicapone
+D1726,Ziprasidone,D1255,Pergolide
+D1726,Ziprasidone,D1431,Rotigotine
+D1726,Ziprasidone,D1604,Tolcapone
+D0575,Entacapone,D1368,Quetiapine
+D1325,Pramipexole,D1368,Quetiapine
+D1427,Ropinirole,D1413,Risperidone
+D1325,Pramipexole,D1413,Risperidone
+D1325,Pramipexole,D0105,Aripiprazole
+D1427,Ropinirole,D1368,Quetiapine
+D1166,Olanzapine,D1325,Pramipexole
+D1325,Pramipexole,D1352,Promethazine
+D1427,Ropinirole,D1166,Olanzapine
+D1427,Ropinirole,D0105,Aripiprazole
+D1427,Ropinirole,D1346,Prochlorperazine
+D1726,Ziprasidone,D1427,Ropinirole
+D0575,Entacapone,D1413,Risperidone
+D0228,Cabergoline,D1368,Quetiapine
+D1166,Olanzapine,D1255,Pergolide
+D0370,Clozapine,D1255,Pergolide
+D1255,Pergolide,D1368,Quetiapine
+D1726,Ziprasidone,D1325,Pramipexole
+D0228,Cabergoline,D1413,Risperidone
+D1325,Pramipexole,D1346,Prochlorperazine
+D1413,Risperidone,D1255,Pergolide
+D1427,Ropinirole,D0370,Clozapine
+D0370,Clozapine,D0575,Entacapone
+D0228,Cabergoline,D1166,Olanzapine
+D0228,Cabergoline,D0105,Aripiprazole
+D1166,Olanzapine,D0575,Entacapone
+D0228,Cabergoline,D0750,Haloperidol
+D0228,Cabergoline,D0370,Clozapine
+D0010,Acebutolol,D0154,Belladonna
+D0010,Acebutolol,D1000,Mepenzolate
+D0010,Acebutolol,D1031,Methscopolamine
+D0117,Atenolol,D0123,Atropine
+D0117,Atenolol,D0154,Belladonna
+D0117,Atenolol,D0353,Clidinium
+D0117,Atenolol,D0482,Dicyclomine
+D0117,Atenolol,D0782,Hyoscyamine
+D0117,Atenolol,D1000,Mepenzolate
+D0117,Atenolol,D1031,Methscopolamine
+D0117,Atenolol,D1202,Oxybutynin
+D0117,Atenolol,D1347,Procyclidine
+D0117,Atenolol,D1354,Propantheline
+D0117,Atenolol,D1607,Tolterodine
+D0117,Atenolol,D1641,Trihexyphenidyl
+D0123,Atropine,D0010,Acebutolol
+D0123,Atropine,D0188,Bisoprolol
+D0123,Atropine,D0267,Carvedilol
+D0123,Atropine,D0884,Labetalol
+D0123,Atropine,D1098,Nadolol
+D0123,Atropine,D1114,Nebivolol
+D0123,Atropine,D1244,Penbutolol
+D0123,Atropine,D1293,Pindolol
+D0173,Betaxolol,D0123,Atropine
+D0173,Betaxolol,D0154,Belladonna
+D0173,Betaxolol,D0183,Biperiden
+D0173,Betaxolol,D0353,Clidinium
+D0173,Betaxolol,D0482,Dicyclomine
+D0173,Betaxolol,D0782,Hyoscyamine
+D0173,Betaxolol,D1000,Mepenzolate
+D0173,Betaxolol,D1031,Methscopolamine
+D0173,Betaxolol,D1202,Oxybutynin
+D0173,Betaxolol,D1347,Procyclidine
+D0173,Betaxolol,D1354,Propantheline
+D0173,Betaxolol,D1450,Scopolamine
+D0173,Betaxolol,D1607,Tolterodine
+D0173,Betaxolol,D1641,Trihexyphenidyl
+D0173,Betaxolol,D1656,Trospium
+D0183,Biperiden,D0010,Acebutolol
+D0183,Biperiden,D0267,Carvedilol
+D0188,Bisoprolol,D0154,Belladonna
+D0188,Bisoprolol,D0353,Clidinium
+D0188,Bisoprolol,D0482,Dicyclomine
+D0188,Bisoprolol,D1000,Mepenzolate
+D0188,Bisoprolol,D1031,Methscopolamine
+D0188,Bisoprolol,D1202,Oxybutynin
+D0188,Bisoprolol,D1354,Propantheline
+D0188,Bisoprolol,D1450,Scopolamine
+D0188,Bisoprolol,D1607,Tolterodine
+D0224,Butabarbital,D0226,Butorphanol
+D0265,Carteolol,D0123,Atropine
+D0265,Carteolol,D0154,Belladonna
+D0265,Carteolol,D0353,Clidinium
+D0265,Carteolol,D0482,Dicyclomine
+D0267,Carvedilol,D0154,Belladonna
+D0267,Carvedilol,D1000,Mepenzolate
+D0267,Carvedilol,D1031,Methscopolamine
+D0353,Clidinium,D0010,Acebutolol
+D0353,Clidinium,D0267,Carvedilol
+D0353,Clidinium,D1098,Nadolol
+D0353,Clidinium,D1114,Nebivolol
+D0353,Clidinium,D1244,Penbutolol
+D0353,Clidinium,D1293,Pindolol
+D0482,Dicyclomine,D0010,Acebutolol
+D0482,Dicyclomine,D0267,Carvedilol
+D0482,Dicyclomine,D1244,Penbutolol
+D0482,Dicyclomine,D1293,Pindolol
+D0782,Hyoscyamine,D0010,Acebutolol
+D0782,Hyoscyamine,D0188,Bisoprolol
+D0782,Hyoscyamine,D0265,Carteolol
+D0782,Hyoscyamine,D0267,Carvedilol
+D0782,Hyoscyamine,D1098,Nadolol
+D0782,Hyoscyamine,D1114,Nebivolol
+D0782,Hyoscyamine,D1244,Penbutolol
+D0782,Hyoscyamine,D1293,Pindolol
+D0782,Hyoscyamine,D1357,Propranolol
+D0782,Hyoscyamine,D1498,Sotalol
+D0884,Labetalol,D0154,Belladonna
+D0884,Labetalol,D0183,Biperiden
+D0884,Labetalol,D0353,Clidinium
+D0884,Labetalol,D0482,Dicyclomine
+D0884,Labetalol,D1000,Mepenzolate
+D0884,Labetalol,D1031,Methscopolamine
+D0884,Labetalol,D1202,Oxybutynin
+D0884,Labetalol,D1354,Propantheline
+D0884,Labetalol,D1450,Scopolamine
+D0884,Labetalol,D1607,Tolterodine
+D1049,Metoprolol,D0123,Atropine
+D1049,Metoprolol,D0154,Belladonna
+D1049,Metoprolol,D0353,Clidinium
+D1049,Metoprolol,D0482,Dicyclomine
+D1049,Metoprolol,D0782,Hyoscyamine
+D1098,Nadolol,D0154,Belladonna
+D1114,Nebivolol,D0154,Belladonna
+D1202,Oxybutynin,D0010,Acebutolol
+D1202,Oxybutynin,D0267,Carvedilol
+D1244,Penbutolol,D0154,Belladonna
+D1293,Pindolol,D0154,Belladonna
+D1347,Procyclidine,D0010,Acebutolol
+D1347,Procyclidine,D0188,Bisoprolol
+D1347,Procyclidine,D0267,Carvedilol
+D1347,Procyclidine,D0884,Labetalol
+D1354,Propantheline,D0010,Acebutolol
+D1354,Propantheline,D0267,Carvedilol
+D1357,Propranolol,D0123,Atropine
+D1357,Propranolol,D0154,Belladonna
+D1357,Propranolol,D0353,Clidinium
+D1357,Propranolol,D0482,Dicyclomine
+D1450,Scopolamine,D0010,Acebutolol
+D1498,Sotalol,D0123,Atropine
+D1498,Sotalol,D0154,Belladonna
+D1498,Sotalol,D0353,Clidinium
+D1498,Sotalol,D0482,Dicyclomine
+D1585,Timolol,D0123,Atropine
+D1585,Timolol,D0154,Belladonna
+D1585,Timolol,D0353,Clidinium
+D1585,Timolol,D0482,Dicyclomine
+D1585,Timolol,D0782,Hyoscyamine
+D1607,Tolterodine,D0010,Acebutolol
+D1607,Tolterodine,D0267,Carvedilol
+D1641,Trihexyphenidyl,D0010,Acebutolol
+D1641,Trihexyphenidyl,D0188,Bisoprolol
+D1641,Trihexyphenidyl,D0267,Carvedilol
+D1641,Trihexyphenidyl,D0884,Labetalol
+D1656,Trospium,D0010,Acebutolol
+D1656,Trospium,D0117,Atenolol
+D1656,Trospium,D0188,Bisoprolol
+D1656,Trospium,D0267,Carvedilol
+D1656,Trospium,D0884,Labetalol
+D0117,Atenolol,D0733,Glycopyrronium
+D0160,Benzatropine,D0010,Acebutolol
+D0160,Benzatropine,D0117,Atenolol
+D0160,Benzatropine,D0188,Bisoprolol
+D0160,Benzatropine,D0265,Carteolol
+D0160,Benzatropine,D0267,Carvedilol
+D0160,Benzatropine,D0884,Labetalol
+D0160,Benzatropine,D1049,Metoprolol
+D0160,Benzatropine,D1098,Nadolol
+D0160,Benzatropine,D1114,Nebivolol
+D0160,Benzatropine,D1244,Penbutolol
+D0160,Benzatropine,D1293,Pindolol
+D0160,Benzatropine,D1357,Propranolol
+D0160,Benzatropine,D1498,Sotalol
+D0160,Benzatropine,D1585,Timolol
+D0173,Betaxolol,D0160,Benzatropine
+D0173,Betaxolol,D0733,Glycopyrronium
+D0183,Biperiden,D1098,Nadolol
+D0183,Biperiden,D1114,Nebivolol
+D0183,Biperiden,D1244,Penbutolol
+D0183,Biperiden,D1293,Pindolol
+D0188,Bisoprolol,D0733,Glycopyrronium
+D0265,Carteolol,D0183,Biperiden
+D0265,Carteolol,D0733,Glycopyrronium
+D0265,Carteolol,D1000,Mepenzolate
+D0265,Carteolol,D1031,Methscopolamine
+D0265,Carteolol,D1202,Oxybutynin
+D0265,Carteolol,D1354,Propantheline
+D0265,Carteolol,D1450,Scopolamine
+D0265,Carteolol,D1607,Tolterodine
+D0470,Dezocine,D1046,Metoclopramide
+D0733,Glycopyrronium,D0010,Acebutolol
+D0733,Glycopyrronium,D0267,Carvedilol
+D0733,Glycopyrronium,D1098,Nadolol
+D0733,Glycopyrronium,D1114,Nebivolol
+D0733,Glycopyrronium,D1244,Penbutolol
+D0884,Labetalol,D0733,Glycopyrronium
+D0909,Levacetylmethadol,D1046,Metoclopramide
+D1000,Mepenzolate,D1114,Nebivolol
+D1001,Meperidine,D1046,Metoclopramide
+D1046,Metoclopramide,D0493,Dihydrocodeine
+D1046,Metoclopramide,D1183,Opium
+D1049,Metoprolol,D0183,Biperiden
+D1049,Metoprolol,D0733,Glycopyrronium
+D1049,Metoprolol,D1000,Mepenzolate
+D1049,Metoprolol,D1031,Methscopolamine
+D1049,Metoprolol,D1202,Oxybutynin
+D1049,Metoprolol,D1347,Procyclidine
+D1049,Metoprolol,D1354,Propantheline
+D1049,Metoprolol,D1450,Scopolamine
+D1049,Metoprolol,D1607,Tolterodine
+D1049,Metoprolol,D1641,Trihexyphenidyl
+D1090,Morphine (liposomal),D1046,Metoclopramide
+D1089,Morphine,D1046,Metoclopramide
+D1098,Nadolol,D1000,Mepenzolate
+D1098,Nadolol,D1031,Methscopolamine
+D1100,Nalbuphine,D1046,Metoclopramide
+D1114,Nebivolol,D1031,Methscopolamine
+D1202,Oxybutynin,D1098,Nadolol
+D1202,Oxybutynin,D1114,Nebivolol
+D1202,Oxybutynin,D1244,Penbutolol
+D1203,Oxycodone,D1046,Metoclopramide
+D1244,Penbutolol,D1000,Mepenzolate
+D1244,Penbutolol,D1031,Methscopolamine
+D1247,Pentazocine,D1046,Metoclopramide
+D1293,Pindolol,D0733,Glycopyrronium
+D1293,Pindolol,D1000,Mepenzolate
+D1293,Pindolol,D1031,Methscopolamine
+D1293,Pindolol,D1202,Oxybutynin
+D1293,Pindolol,D1607,Tolterodine
+D1347,Procyclidine,D0265,Carteolol
+D1347,Procyclidine,D1098,Nadolol
+D1347,Procyclidine,D1114,Nebivolol
+D1347,Procyclidine,D1244,Penbutolol
+D1347,Procyclidine,D1293,Pindolol
+D1347,Procyclidine,D1357,Propranolol
+D1347,Procyclidine,D1498,Sotalol
+D1354,Propantheline,D1098,Nadolol
+D1354,Propantheline,D1114,Nebivolol
+D1354,Propantheline,D1244,Penbutolol
+D1354,Propantheline,D1293,Pindolol
+D1357,Propranolol,D0183,Biperiden
+D1357,Propranolol,D0733,Glycopyrronium
+D1357,Propranolol,D1000,Mepenzolate
+D1357,Propranolol,D1031,Methscopolamine
+D1357,Propranolol,D1202,Oxybutynin
+D1357,Propranolol,D1354,Propantheline
+D1357,Propranolol,D1450,Scopolamine
+D1357,Propranolol,D1607,Tolterodine
+D1390,Remifentanil,D1046,Metoclopramide
+D1450,Scopolamine,D1098,Nadolol
+D1450,Scopolamine,D1114,Nebivolol
+D1450,Scopolamine,D1244,Penbutolol
+D1450,Scopolamine,D1293,Pindolol
+D1498,Sotalol,D0183,Biperiden
+D1498,Sotalol,D0733,Glycopyrronium
+D1498,Sotalol,D1000,Mepenzolate
+D1498,Sotalol,D1031,Methscopolamine
+D1498,Sotalol,D1202,Oxybutynin
+D1498,Sotalol,D1354,Propantheline
+D1498,Sotalol,D1450,Scopolamine
+D1498,Sotalol,D1607,Tolterodine
+D1512,Sufentanil,D1046,Metoclopramide
+D1585,Timolol,D0183,Biperiden
+D1585,Timolol,D0733,Glycopyrronium
+D1585,Timolol,D1000,Mepenzolate
+D1585,Timolol,D1202,Oxybutynin
+D1585,Timolol,D1347,Procyclidine
+D1585,Timolol,D1354,Propantheline
+D1585,Timolol,D1450,Scopolamine
+D1585,Timolol,D1607,Tolterodine
+D1585,Timolol,D1641,Trihexyphenidyl
+D1607,Tolterodine,D1098,Nadolol
+D1607,Tolterodine,D1114,Nebivolol
+D1607,Tolterodine,D1244,Penbutolol
+D1641,Trihexyphenidyl,D0265,Carteolol
+D1641,Trihexyphenidyl,D1098,Nadolol
+D1641,Trihexyphenidyl,D1114,Nebivolol
+D1641,Trihexyphenidyl,D1244,Penbutolol
+D1641,Trihexyphenidyl,D1357,Propranolol
+D1641,Trihexyphenidyl,D1498,Sotalol
+D1656,Trospium,D0265,Carteolol
+D1656,Trospium,D1049,Metoprolol
+D1656,Trospium,D1098,Nadolol
+D1656,Trospium,D1114,Nebivolol
+D1656,Trospium,D1244,Penbutolol
+D1656,Trospium,D1293,Pindolol
+D1656,Trospium,D1357,Propranolol
+D1656,Trospium,D1498,Sotalol
+D1656,Trospium,D1585,Timolol
+D1075,Mirtazapine,D0363,Clonidine
+D0363,Clonidine,D0920,Levomilnacipran
+D0363,Clonidine,D1066,Milnacipran
+D0363,Clonidine,D1535,Tapentadol
+D1689,Venlafaxine,D0363,Clonidine
+D0539,Duloxetine,D0363,Clonidine
+D0497,Diltiazem,D0017,Acetylsalicylic acid
+D1690,Verapamil,D0017,Acetylsalicylic acid
+D0298,Celecoxib,D0585,Eplerenone
+D0476,Diclofenac,D0585,Eplerenone
+D0585,Eplerenone,D0210,Bromfenac
+D0585,Eplerenone,D0331,Choline salicylate
+D0585,Eplerenone,D0489,Diflunisal
+D0585,Eplerenone,D0624,Etodolac
+D0585,Eplerenone,D0680,Flurbiprofen
+D0585,Eplerenone,D0786,Ibuprofen
+D0585,Eplerenone,D0881,Ketoprofen
+D0585,Eplerenone,D0991,Mefenamic acid
+D0585,Eplerenone,D0995,Meloxicam
+D0585,Eplerenone,D1109,Naproxen
+D0585,Eplerenone,D1196,Oxaprozin
+D0585,Eplerenone,D1274,Phenylbutazone
+D0585,Eplerenone,D1442,Salsalate
+D0645,Fenoprofen,D0585,Eplerenone
+D0800,Indomethacin,D0585,Eplerenone
+D0882,Ketorolac,D0585,Eplerenone
+D1097,Nabumetone,D0585,Eplerenone
+D1300,Piroxicam,D0585,Eplerenone
+D1421,Rofecoxib,D0585,Eplerenone
+D1520,Sulindac,D0585,Eplerenone
+D1606,Tolmetin,D0585,Eplerenone
+D1674,Valdecoxib,D0585,Eplerenone
+D0585,Eplerenone,D0017,Acetylsalicylic acid
+D0585,Eplerenone,D0988,Meclofenamic acid
+D0585,Eplerenone,D1272,Phenyl salicylate
+D0585,Eplerenone,D1439,Salicylic acid (sodium)
+D1429,Rosiglitazone,D0341,Ciprofloxacin
+D0712,Gatifloxacin,D1779,Dulaglutide
+D0712,Gatifloxacin,D1782,Ertugliflozin
+D0712,Gatifloxacin,D1784,Exenatide
+D0712,Gatifloxacin,D1887,Semaglutide
+D1246,Pentamidine,D1779,Dulaglutide
+D1246,Pentamidine,D1782,Ertugliflozin
+D1246,Pentamidine,D1887,Semaglutide
+D0340,Cinoxacin,D1779,Dulaglutide
+D0340,Cinoxacin,D1782,Ertugliflozin
+D0340,Cinoxacin,D1784,Exenatide
+D0340,Cinoxacin,D1887,Semaglutide
+D0341,Ciprofloxacin,D1779,Dulaglutide
+D0341,Ciprofloxacin,D1782,Ertugliflozin
+D0341,Ciprofloxacin,D1784,Exenatide
+D0341,Ciprofloxacin,D1887,Semaglutide
+D0438,Delafloxacin,D1887,Semaglutide
+D0573,Enoxacin,D1779,Dulaglutide
+D0573,Enoxacin,D1782,Ertugliflozin
+D0573,Enoxacin,D1784,Exenatide
+D0573,Enoxacin,D1887,Semaglutide
+D1782,Ertugliflozin,D0438,Delafloxacin
+D1784,Exenatide,D0438,Delafloxacin
+D0716,Gemifloxacin,D1782,Ertugliflozin
+D0716,Gemifloxacin,D1784,Exenatide
+D0716,Gemifloxacin,D1887,Semaglutide
+D0740,Grepafloxacin,D1779,Dulaglutide
+D0740,Grepafloxacin,D1782,Ertugliflozin
+D0740,Grepafloxacin,D1887,Semaglutide
+D0919,Levofloxacin,D1779,Dulaglutide
+D0919,Levofloxacin,D1782,Ertugliflozin
+D0919,Levofloxacin,D1784,Exenatide
+D0919,Levofloxacin,D1887,Semaglutide
+D0943,Lomefloxacin,D1779,Dulaglutide
+D0943,Lomefloxacin,D1782,Ertugliflozin
+D0943,Lomefloxacin,D1784,Exenatide
+D0943,Lomefloxacin,D1887,Semaglutide
+D1092,Moxifloxacin,D1779,Dulaglutide
+D1092,Moxifloxacin,D1782,Ertugliflozin
+D1092,Moxifloxacin,D1784,Exenatide
+D1092,Moxifloxacin,D1887,Semaglutide
+D1102,Nalidixic acid,D1779,Dulaglutide
+D1102,Nalidixic acid,D1782,Ertugliflozin
+D1102,Nalidixic acid,D1784,Exenatide
+D1102,Nalidixic acid,D1887,Semaglutide
+D1155,Norfloxacin,D1779,Dulaglutide
+D1155,Norfloxacin,D1782,Ertugliflozin
+D1155,Norfloxacin,D1784,Exenatide
+D1155,Norfloxacin,D1887,Semaglutide
+D1165,Ofloxacin,D1779,Dulaglutide
+D1165,Ofloxacin,D1782,Ertugliflozin
+D1165,Ofloxacin,D1784,Exenatide
+D1165,Ofloxacin,D1887,Semaglutide
+D1499,Sparfloxacin,D1779,Dulaglutide
+D1499,Sparfloxacin,D1782,Ertugliflozin
+D1499,Sparfloxacin,D1784,Exenatide
+D1499,Sparfloxacin,D1887,Semaglutide
+D1657,Trovafloxacin,D1779,Dulaglutide
+D1657,Trovafloxacin,D1782,Ertugliflozin
+D1657,Trovafloxacin,D1784,Exenatide
+D1657,Trovafloxacin,D1887,Semaglutide
+D0891,Lanreotide,D1779,Dulaglutide
+D0891,Lanreotide,D1782,Ertugliflozin
+D0891,Lanreotide,D1887,Semaglutide
+D1163,Octreotide,D1779,Dulaglutide
+D1163,Octreotide,D1784,Exenatide
+D1163,Octreotide,D1887,Semaglutide
+D1230,Pasireotide,D1779,Dulaglutide
+D1230,Pasireotide,D1887,Semaglutide
+D0013,Acetohexamide,D0341,Ciprofloxacin
+D0013,Acetohexamide,D0438,Delafloxacin
+D0013,Acetohexamide,D0712,Gatifloxacin
+D0013,Acetohexamide,D0716,Gemifloxacin
+D0013,Acetohexamide,D0919,Levofloxacin
+D0013,Acetohexamide,D1155,Norfloxacin
+D0013,Acetohexamide,D1165,Ofloxacin
+D0013,Acetohexamide,D1657,Trovafloxacin
+D0325,Chlorpropamide,D0340,Cinoxacin
+D0325,Chlorpropamide,D0438,Delafloxacin
+D0325,Chlorpropamide,D0712,Gatifloxacin
+D0325,Chlorpropamide,D0716,Gemifloxacin
+D0325,Chlorpropamide,D0919,Levofloxacin
+D0325,Chlorpropamide,D0943,Lomefloxacin
+D0325,Chlorpropamide,D1102,Nalidixic acid
+D0325,Chlorpropamide,D1155,Norfloxacin
+D0325,Chlorpropamide,D1165,Ofloxacin
+D0325,Chlorpropamide,D1499,Sparfloxacin
+D0325,Chlorpropamide,D1657,Trovafloxacin
+D0340,Cinoxacin,D0728,Glipizide
+D0340,Cinoxacin,D0730,Glyburide
+D0340,Cinoxacin,D0808,Insulin aspart (aspart)
+D0340,Cinoxacin,D0809,Insulin degludec
+D0340,Cinoxacin,D0810,Insulin detemir
+D0340,Cinoxacin,D0812,Insulin glulisine
+D0340,Cinoxacin,D1392,Repaglinide
+D0340,Cinoxacin,D1601,Tolazamide
+D0340,Cinoxacin,D1603,Tolbutamide
+D0341,Ciprofloxacin,D0325,Chlorpropamide
+D0341,Ciprofloxacin,D0728,Glipizide
+D0341,Ciprofloxacin,D0730,Glyburide
+D0341,Ciprofloxacin,D0807,Insulin aspart (aspart protamine)
+D0341,Ciprofloxacin,D0808,Insulin aspart (aspart)
+D0341,Ciprofloxacin,D0809,Insulin degludec
+D0341,Ciprofloxacin,D0810,Insulin detemir
+D0341,Ciprofloxacin,D0812,Insulin glulisine
+D0341,Ciprofloxacin,D1112,Nateglinide
+D0341,Ciprofloxacin,D1392,Repaglinide
+D0341,Ciprofloxacin,D1601,Tolazamide
+D0341,Ciprofloxacin,D1603,Tolbutamide
+D0573,Enoxacin,D0325,Chlorpropamide
+D0573,Enoxacin,D0728,Glipizide
+D0573,Enoxacin,D0730,Glyburide
+D0573,Enoxacin,D0808,Insulin aspart (aspart)
+D0573,Enoxacin,D0809,Insulin degludec
+D0573,Enoxacin,D0810,Insulin detemir
+D0573,Enoxacin,D0812,Insulin glulisine
+D0573,Enoxacin,D1112,Nateglinide
+D0573,Enoxacin,D1392,Repaglinide
+D0573,Enoxacin,D1601,Tolazamide
+D0573,Enoxacin,D1603,Tolbutamide
+D0712,Gatifloxacin,D0029,Albiglutide
+D0712,Gatifloxacin,D0042,Alogliptin
+D0712,Gatifloxacin,D0245,Canagliflozin
+D0712,Gatifloxacin,D0418,Dapagliflozin
+D0712,Gatifloxacin,D0565,Empagliflozin
+D0712,Gatifloxacin,D0728,Glipizide
+D0712,Gatifloxacin,D0807,Insulin aspart (aspart protamine)
+D0712,Gatifloxacin,D0808,Insulin aspart (aspart)
+D0712,Gatifloxacin,D0809,Insulin degludec
+D0712,Gatifloxacin,D0810,Insulin detemir
+D0712,Gatifloxacin,D0812,Insulin glulisine
+D0712,Gatifloxacin,D0930,Linagliptin
+D0712,Gatifloxacin,D0936,Liraglutide
+D0712,Gatifloxacin,D0941,Lixisenatide
+D0712,Gatifloxacin,D1294,Pioglitazone
+D0712,Gatifloxacin,D1326,Pramlintide
+D0712,Gatifloxacin,D1449,Saxagliptin
+D0712,Gatifloxacin,D1477,Sitagliptin
+D0712,Gatifloxacin,D1603,Tolbutamide
+D0716,Gemifloxacin,D0807,Insulin aspart (aspart protamine)
+D0716,Gemifloxacin,D0808,Insulin aspart (aspart)
+D0716,Gemifloxacin,D0809,Insulin degludec
+D0716,Gemifloxacin,D0810,Insulin detemir
+D0716,Gemifloxacin,D0812,Insulin glulisine
+D0727,Glimepiride,D0340,Cinoxacin
+D0727,Glimepiride,D0341,Ciprofloxacin
+D0727,Glimepiride,D0438,Delafloxacin
+D0727,Glimepiride,D0573,Enoxacin
+D0727,Glimepiride,D0712,Gatifloxacin
+D0727,Glimepiride,D0716,Gemifloxacin
+D0727,Glimepiride,D0740,Grepafloxacin
+D0727,Glimepiride,D0919,Levofloxacin
+D0727,Glimepiride,D0943,Lomefloxacin
+D0727,Glimepiride,D1102,Nalidixic acid
+D0727,Glimepiride,D1155,Norfloxacin
+D0727,Glimepiride,D1165,Ofloxacin
+D0727,Glimepiride,D1499,Sparfloxacin
+D0727,Glimepiride,D1657,Trovafloxacin
+D0728,Glipizide,D0438,Delafloxacin
+D0728,Glipizide,D0716,Gemifloxacin
+D0728,Glipizide,D0919,Levofloxacin
+D0728,Glipizide,D1165,Ofloxacin
+D0728,Glipizide,D1499,Sparfloxacin
+D0730,Glyburide,D0438,Delafloxacin
+D0730,Glyburide,D0712,Gatifloxacin
+D0730,Glyburide,D0716,Gemifloxacin
+D0730,Glyburide,D0919,Levofloxacin
+D0730,Glyburide,D1155,Norfloxacin
+D0730,Glyburide,D1165,Ofloxacin
+D0730,Glyburide,D1499,Sparfloxacin
+D0740,Grepafloxacin,D0325,Chlorpropamide
+D0740,Grepafloxacin,D0728,Glipizide
+D0740,Grepafloxacin,D0730,Glyburide
+D0740,Grepafloxacin,D0808,Insulin aspart (aspart)
+D0740,Grepafloxacin,D0809,Insulin degludec
+D0740,Grepafloxacin,D0810,Insulin detemir
+D0740,Grepafloxacin,D0812,Insulin glulisine
+D0740,Grepafloxacin,D1112,Nateglinide
+D0740,Grepafloxacin,D1392,Repaglinide
+D0740,Grepafloxacin,D1601,Tolazamide
+D0740,Grepafloxacin,D1603,Tolbutamide
+D0807,Insulin aspart (aspart protamine),D0438,Delafloxacin
+D0808,Insulin aspart (aspart),D0438,Delafloxacin
+D0809,Insulin degludec,D0438,Delafloxacin
+D0810,Insulin detemir,D0438,Delafloxacin
+D0811,Insulin glargine,D0340,Cinoxacin
+D0811,Insulin glargine,D0341,Ciprofloxacin
+D0811,Insulin glargine,D0438,Delafloxacin
+D0811,Insulin glargine,D0573,Enoxacin
+D0811,Insulin glargine,D0712,Gatifloxacin
+D0811,Insulin glargine,D0716,Gemifloxacin
+D0811,Insulin glargine,D0740,Grepafloxacin
+D0811,Insulin glargine,D0919,Levofloxacin
+D0811,Insulin glargine,D0943,Lomefloxacin
+D0811,Insulin glargine,D1092,Moxifloxacin
+D0811,Insulin glargine,D1102,Nalidixic acid
+D0811,Insulin glargine,D1155,Norfloxacin
+D0811,Insulin glargine,D1165,Ofloxacin
+D0811,Insulin glargine,D1499,Sparfloxacin
+D0811,Insulin glargine,D1657,Trovafloxacin
+D0812,Insulin glulisine,D0438,Delafloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0340,Cinoxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0341,Ciprofloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0438,Delafloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0573,Enoxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0712,Gatifloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0716,Gemifloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0740,Grepafloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0919,Levofloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D0943,Lomefloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D1092,Moxifloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D1102,Nalidixic acid
+D0814,"Insulin human (inhalation, rapid acting)",D1155,Norfloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D1165,Ofloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D1499,Sparfloxacin
+D0814,"Insulin human (inhalation, rapid acting)",D1657,Trovafloxacin
+D0815,Insulin human (isophane),D0340,Cinoxacin
+D0815,Insulin human (isophane),D0341,Ciprofloxacin
+D0815,Insulin human (isophane),D0438,Delafloxacin
+D0815,Insulin human (isophane),D0573,Enoxacin
+D0815,Insulin human (isophane),D0712,Gatifloxacin
+D0815,Insulin human (isophane),D0716,Gemifloxacin
+D0815,Insulin human (isophane),D0740,Grepafloxacin
+D0815,Insulin human (isophane),D0919,Levofloxacin
+D0815,Insulin human (isophane),D0943,Lomefloxacin
+D0815,Insulin human (isophane),D1092,Moxifloxacin
+D0815,Insulin human (isophane),D1102,Nalidixic acid
+D0815,Insulin human (isophane),D1155,Norfloxacin
+D0815,Insulin human (isophane),D1165,Ofloxacin
+D0815,Insulin human (isophane),D1499,Sparfloxacin
+D0815,Insulin human (isophane),D1657,Trovafloxacin
+D0816,Insulin human (regular),D0340,Cinoxacin
+D0816,Insulin human (regular),D0341,Ciprofloxacin
+D0816,Insulin human (regular),D0438,Delafloxacin
+D0816,Insulin human (regular),D0573,Enoxacin
+D0816,Insulin human (regular),D0712,Gatifloxacin
+D0816,Insulin human (regular),D0716,Gemifloxacin
+D0816,Insulin human (regular),D0740,Grepafloxacin
+D0816,Insulin human (regular),D0919,Levofloxacin
+D0816,Insulin human (regular),D0943,Lomefloxacin
+D0816,Insulin human (regular),D1092,Moxifloxacin
+D0816,Insulin human (regular),D1102,Nalidixic acid
+D0816,Insulin human (regular),D1155,Norfloxacin
+D0816,Insulin human (regular),D1165,Ofloxacin
+D0816,Insulin human (regular),D1499,Sparfloxacin
+D0816,Insulin human (regular),D1657,Trovafloxacin
+D0817,Insulin human (zinc extended),D0340,Cinoxacin
+D0817,Insulin human (zinc extended),D0341,Ciprofloxacin
+D0817,Insulin human (zinc extended),D0438,Delafloxacin
+D0817,Insulin human (zinc extended),D0573,Enoxacin
+D0817,Insulin human (zinc extended),D0712,Gatifloxacin
+D0817,Insulin human (zinc extended),D0716,Gemifloxacin
+D0817,Insulin human (zinc extended),D0740,Grepafloxacin
+D0817,Insulin human (zinc extended),D0919,Levofloxacin
+D0817,Insulin human (zinc extended),D0943,Lomefloxacin
+D0817,Insulin human (zinc extended),D1092,Moxifloxacin
+D0817,Insulin human (zinc extended),D1102,Nalidixic acid
+D0817,Insulin human (zinc extended),D1155,Norfloxacin
+D0817,Insulin human (zinc extended),D1165,Ofloxacin
+D0817,Insulin human (zinc extended),D1499,Sparfloxacin
+D0817,Insulin human (zinc extended),D1657,Trovafloxacin
+D0818,Insulin human (zinc),D0340,Cinoxacin
+D0818,Insulin human (zinc),D0341,Ciprofloxacin
+D0818,Insulin human (zinc),D0438,Delafloxacin
+D0818,Insulin human (zinc),D0573,Enoxacin
+D0818,Insulin human (zinc),D0712,Gatifloxacin
+D0818,Insulin human (zinc),D0716,Gemifloxacin
+D0818,Insulin human (zinc),D0740,Grepafloxacin
+D0818,Insulin human (zinc),D0919,Levofloxacin
+D0818,Insulin human (zinc),D0943,Lomefloxacin
+D0818,Insulin human (zinc),D1092,Moxifloxacin
+D0818,Insulin human (zinc),D1102,Nalidixic acid
+D0818,Insulin human (zinc),D1155,Norfloxacin
+D0818,Insulin human (zinc),D1165,Ofloxacin
+D0818,Insulin human (zinc),D1499,Sparfloxacin
+D0818,Insulin human (zinc),D1657,Trovafloxacin
+D0813,Insulin human,D0341,Ciprofloxacin
+D0813,Insulin human,D0438,Delafloxacin
+D0813,Insulin human,D0712,Gatifloxacin
+D0813,Insulin human,D0716,Gemifloxacin
+D0813,Insulin human,D0919,Levofloxacin
+D0813,Insulin human,D1092,Moxifloxacin
+D0813,Insulin human,D1155,Norfloxacin
+D0813,Insulin human,D1165,Ofloxacin
+D0813,Insulin human,D1657,Trovafloxacin
+D0820,Insulin lispro (protamine),D0341,Ciprofloxacin
+D0820,Insulin lispro (protamine),D0438,Delafloxacin
+D0820,Insulin lispro (protamine),D0712,Gatifloxacin
+D0820,Insulin lispro (protamine),D0716,Gemifloxacin
+D0820,Insulin lispro (protamine),D0919,Levofloxacin
+D0820,Insulin lispro (protamine),D1092,Moxifloxacin
+D0820,Insulin lispro (protamine),D1155,Norfloxacin
+D0820,Insulin lispro (protamine),D1165,Ofloxacin
+D0820,Insulin lispro (protamine),D1657,Trovafloxacin
+D0819,Insulin lispro,D0340,Cinoxacin
+D0819,Insulin lispro,D0341,Ciprofloxacin
+D0819,Insulin lispro,D0438,Delafloxacin
+D0819,Insulin lispro,D0573,Enoxacin
+D0819,Insulin lispro,D0712,Gatifloxacin
+D0819,Insulin lispro,D0716,Gemifloxacin
+D0819,Insulin lispro,D0740,Grepafloxacin
+D0819,Insulin lispro,D0919,Levofloxacin
+D0819,Insulin lispro,D0943,Lomefloxacin
+D0819,Insulin lispro,D1092,Moxifloxacin
+D0819,Insulin lispro,D1102,Nalidixic acid
+D0819,Insulin lispro,D1155,Norfloxacin
+D0819,Insulin lispro,D1165,Ofloxacin
+D0819,Insulin lispro,D1499,Sparfloxacin
+D0819,Insulin lispro,D1657,Trovafloxacin
+D0919,Levofloxacin,D0807,Insulin aspart (aspart protamine)
+D0919,Levofloxacin,D0808,Insulin aspart (aspart)
+D0919,Levofloxacin,D0809,Insulin degludec
+D0919,Levofloxacin,D0810,Insulin detemir
+D0919,Levofloxacin,D0812,Insulin glulisine
+D0943,Lomefloxacin,D0728,Glipizide
+D0943,Lomefloxacin,D0730,Glyburide
+D0943,Lomefloxacin,D0808,Insulin aspart (aspart)
+D0943,Lomefloxacin,D0809,Insulin degludec
+D0943,Lomefloxacin,D0810,Insulin detemir
+D0943,Lomefloxacin,D0812,Insulin glulisine
+D0943,Lomefloxacin,D1603,Tolbutamide
+D1015,Metformin,D0712,Gatifloxacin
+D1064,Miglitol,D0712,Gatifloxacin
+D1092,Moxifloxacin,D0013,Acetohexamide
+D1092,Moxifloxacin,D0325,Chlorpropamide
+D1092,Moxifloxacin,D0727,Glimepiride
+D1092,Moxifloxacin,D0728,Glipizide
+D1092,Moxifloxacin,D0730,Glyburide
+D1092,Moxifloxacin,D0807,Insulin aspart (aspart protamine)
+D1092,Moxifloxacin,D0808,Insulin aspart (aspart)
+D1092,Moxifloxacin,D0809,Insulin degludec
+D1092,Moxifloxacin,D0810,Insulin detemir
+D1092,Moxifloxacin,D0812,Insulin glulisine
+D1092,Moxifloxacin,D1112,Nateglinide
+D1092,Moxifloxacin,D1392,Repaglinide
+D1092,Moxifloxacin,D1601,Tolazamide
+D1092,Moxifloxacin,D1603,Tolbutamide
+D1102,Nalidixic acid,D0728,Glipizide
+D1102,Nalidixic acid,D0730,Glyburide
+D1102,Nalidixic acid,D0808,Insulin aspart (aspart)
+D1102,Nalidixic acid,D0809,Insulin degludec
+D1102,Nalidixic acid,D0810,Insulin detemir
+D1102,Nalidixic acid,D0812,Insulin glulisine
+D1102,Nalidixic acid,D1392,Repaglinide
+D1102,Nalidixic acid,D1601,Tolazamide
+D1102,Nalidixic acid,D1603,Tolbutamide
+D1112,Nateglinide,D0340,Cinoxacin
+D1112,Nateglinide,D0438,Delafloxacin
+D1112,Nateglinide,D0712,Gatifloxacin
+D1112,Nateglinide,D0716,Gemifloxacin
+D1112,Nateglinide,D0919,Levofloxacin
+D1112,Nateglinide,D0943,Lomefloxacin
+D1112,Nateglinide,D1102,Nalidixic acid
+D1112,Nateglinide,D1155,Norfloxacin
+D1112,Nateglinide,D1165,Ofloxacin
+D1112,Nateglinide,D1499,Sparfloxacin
+D1155,Norfloxacin,D0728,Glipizide
+D1155,Norfloxacin,D0807,Insulin aspart (aspart protamine)
+D1155,Norfloxacin,D0808,Insulin aspart (aspart)
+D1155,Norfloxacin,D0809,Insulin degludec
+D1155,Norfloxacin,D0810,Insulin detemir
+D1155,Norfloxacin,D0812,Insulin glulisine
+D1155,Norfloxacin,D1603,Tolbutamide
+D1165,Ofloxacin,D0807,Insulin aspart (aspart protamine)
+D1165,Ofloxacin,D0808,Insulin aspart (aspart)
+D1165,Ofloxacin,D0809,Insulin degludec
+D1165,Ofloxacin,D0810,Insulin detemir
+D1165,Ofloxacin,D0812,Insulin glulisine
+D1392,Repaglinide,D0438,Delafloxacin
+D1392,Repaglinide,D0712,Gatifloxacin
+D1392,Repaglinide,D0716,Gemifloxacin
+D1392,Repaglinide,D0919,Levofloxacin
+D1392,Repaglinide,D0943,Lomefloxacin
+D1392,Repaglinide,D1155,Norfloxacin
+D1392,Repaglinide,D1165,Ofloxacin
+D1392,Repaglinide,D1499,Sparfloxacin
+D1429,Rosiglitazone,D0712,Gatifloxacin
+D1499,Sparfloxacin,D0808,Insulin aspart (aspart)
+D1499,Sparfloxacin,D0809,Insulin degludec
+D1499,Sparfloxacin,D0810,Insulin detemir
+D1499,Sparfloxacin,D0812,Insulin glulisine
+D1601,Tolazamide,D0438,Delafloxacin
+D1601,Tolazamide,D0712,Gatifloxacin
+D1601,Tolazamide,D0716,Gemifloxacin
+D1601,Tolazamide,D0919,Levofloxacin
+D1601,Tolazamide,D0943,Lomefloxacin
+D1601,Tolazamide,D1155,Norfloxacin
+D1601,Tolazamide,D1165,Ofloxacin
+D1601,Tolazamide,D1499,Sparfloxacin
+D1603,Tolbutamide,D0438,Delafloxacin
+D1603,Tolbutamide,D0716,Gemifloxacin
+D1603,Tolbutamide,D0919,Levofloxacin
+D1603,Tolbutamide,D1165,Ofloxacin
+D1603,Tolbutamide,D1499,Sparfloxacin
+D1652,Troglitazone,D0712,Gatifloxacin
+D1657,Trovafloxacin,D0728,Glipizide
+D1657,Trovafloxacin,D0730,Glyburide
+D1657,Trovafloxacin,D0807,Insulin aspart (aspart protamine)
+D1657,Trovafloxacin,D0808,Insulin aspart (aspart)
+D1657,Trovafloxacin,D0809,Insulin degludec
+D1657,Trovafloxacin,D0810,Insulin detemir
+D1657,Trovafloxacin,D0812,Insulin glulisine
+D1657,Trovafloxacin,D1112,Nateglinide
+D1657,Trovafloxacin,D1392,Repaglinide
+D1657,Trovafloxacin,D1601,Tolazamide
+D1657,Trovafloxacin,D1603,Tolbutamide
+D0009,Acarbose,D0340,Cinoxacin
+D0009,Acarbose,D0438,Delafloxacin
+D0009,Acarbose,D0573,Enoxacin
+D0009,Acarbose,D0716,Gemifloxacin
+D0009,Acarbose,D0740,Grepafloxacin
+D0009,Acarbose,D0919,Levofloxacin
+D0009,Acarbose,D0943,Lomefloxacin
+D0009,Acarbose,D1102,Nalidixic acid
+D0009,Acarbose,D1499,Sparfloxacin
+D0029,Albiglutide,D0438,Delafloxacin
+D0042,Alogliptin,D0438,Delafloxacin
+D0245,Canagliflozin,D0438,Delafloxacin
+D0418,Dapagliflozin,D0438,Delafloxacin
+D0565,Empagliflozin,D0438,Delafloxacin
+D0930,Linagliptin,D0438,Delafloxacin
+D0936,Liraglutide,D0438,Delafloxacin
+D0941,Lixisenatide,D0438,Delafloxacin
+D1015,Metformin,D0340,Cinoxacin
+D1015,Metformin,D0438,Delafloxacin
+D1015,Metformin,D0573,Enoxacin
+D1015,Metformin,D0740,Grepafloxacin
+D1015,Metformin,D0919,Levofloxacin
+D1015,Metformin,D0943,Lomefloxacin
+D1015,Metformin,D1102,Nalidixic acid
+D1015,Metformin,D1499,Sparfloxacin
+D1015,Metformin,D1657,Trovafloxacin
+D1064,Miglitol,D0340,Cinoxacin
+D1064,Miglitol,D0341,Ciprofloxacin
+D1064,Miglitol,D0438,Delafloxacin
+D1064,Miglitol,D0716,Gemifloxacin
+D1064,Miglitol,D0919,Levofloxacin
+D1064,Miglitol,D0943,Lomefloxacin
+D1064,Miglitol,D1102,Nalidixic acid
+D1064,Miglitol,D1155,Norfloxacin
+D1064,Miglitol,D1165,Ofloxacin
+D1064,Miglitol,D1499,Sparfloxacin
+D1064,Miglitol,D1657,Trovafloxacin
+D1294,Pioglitazone,D0438,Delafloxacin
+D1294,Pioglitazone,D0716,Gemifloxacin
+D1294,Pioglitazone,D0919,Levofloxacin
+D1294,Pioglitazone,D1499,Sparfloxacin
+D1326,Pramlintide,D0438,Delafloxacin
+D1429,Rosiglitazone,D0340,Cinoxacin
+D1429,Rosiglitazone,D0438,Delafloxacin
+D1429,Rosiglitazone,D0573,Enoxacin
+D1429,Rosiglitazone,D0919,Levofloxacin
+D1429,Rosiglitazone,D0943,Lomefloxacin
+D1429,Rosiglitazone,D1102,Nalidixic acid
+D1429,Rosiglitazone,D1155,Norfloxacin
+D1429,Rosiglitazone,D1499,Sparfloxacin
+D1449,Saxagliptin,D0438,Delafloxacin
+D1477,Sitagliptin,D0438,Delafloxacin
+D1652,Troglitazone,D0341,Ciprofloxacin
+D1652,Troglitazone,D0438,Delafloxacin
+D1652,Troglitazone,D0716,Gemifloxacin
+D1652,Troglitazone,D0919,Levofloxacin
+D1652,Troglitazone,D1092,Moxifloxacin
+D1652,Troglitazone,D1155,Norfloxacin
+D1652,Troglitazone,D1657,Trovafloxacin
+D0340,Cinoxacin,D0029,Albiglutide
+D0340,Cinoxacin,D0042,Alogliptin
+D0340,Cinoxacin,D0245,Canagliflozin
+D0340,Cinoxacin,D0418,Dapagliflozin
+D0340,Cinoxacin,D0565,Empagliflozin
+D0340,Cinoxacin,D0930,Linagliptin
+D0340,Cinoxacin,D0936,Liraglutide
+D0340,Cinoxacin,D1294,Pioglitazone
+D0340,Cinoxacin,D1326,Pramlintide
+D0340,Cinoxacin,D1449,Saxagliptin
+D0340,Cinoxacin,D1477,Sitagliptin
+D0341,Ciprofloxacin,D0029,Albiglutide
+D0341,Ciprofloxacin,D0042,Alogliptin
+D0341,Ciprofloxacin,D0245,Canagliflozin
+D0341,Ciprofloxacin,D0418,Dapagliflozin
+D0341,Ciprofloxacin,D0565,Empagliflozin
+D0341,Ciprofloxacin,D0930,Linagliptin
+D0341,Ciprofloxacin,D0936,Liraglutide
+D0341,Ciprofloxacin,D0941,Lixisenatide
+D0341,Ciprofloxacin,D1326,Pramlintide
+D0341,Ciprofloxacin,D1449,Saxagliptin
+D0341,Ciprofloxacin,D1477,Sitagliptin
+D0573,Enoxacin,D0029,Albiglutide
+D0573,Enoxacin,D0042,Alogliptin
+D0573,Enoxacin,D0245,Canagliflozin
+D0573,Enoxacin,D0418,Dapagliflozin
+D0573,Enoxacin,D0565,Empagliflozin
+D0573,Enoxacin,D0930,Linagliptin
+D0573,Enoxacin,D0936,Liraglutide
+D0573,Enoxacin,D0941,Lixisenatide
+D0573,Enoxacin,D1064,Miglitol
+D0573,Enoxacin,D1294,Pioglitazone
+D0573,Enoxacin,D1326,Pramlintide
+D0573,Enoxacin,D1449,Saxagliptin
+D0573,Enoxacin,D1477,Sitagliptin
+D0716,Gemifloxacin,D0029,Albiglutide
+D0716,Gemifloxacin,D0042,Alogliptin
+D0716,Gemifloxacin,D0245,Canagliflozin
+D0716,Gemifloxacin,D0418,Dapagliflozin
+D0716,Gemifloxacin,D0565,Empagliflozin
+D0716,Gemifloxacin,D0930,Linagliptin
+D0716,Gemifloxacin,D0936,Liraglutide
+D0716,Gemifloxacin,D0941,Lixisenatide
+D0716,Gemifloxacin,D1326,Pramlintide
+D0716,Gemifloxacin,D1449,Saxagliptin
+D0716,Gemifloxacin,D1477,Sitagliptin
+D0740,Grepafloxacin,D0029,Albiglutide
+D0740,Grepafloxacin,D0042,Alogliptin
+D0740,Grepafloxacin,D0245,Canagliflozin
+D0740,Grepafloxacin,D0418,Dapagliflozin
+D0740,Grepafloxacin,D0565,Empagliflozin
+D0740,Grepafloxacin,D0930,Linagliptin
+D0740,Grepafloxacin,D0936,Liraglutide
+D0740,Grepafloxacin,D0941,Lixisenatide
+D0740,Grepafloxacin,D1064,Miglitol
+D0740,Grepafloxacin,D1294,Pioglitazone
+D0740,Grepafloxacin,D1326,Pramlintide
+D0740,Grepafloxacin,D1429,Rosiglitazone
+D0740,Grepafloxacin,D1449,Saxagliptin
+D0740,Grepafloxacin,D1477,Sitagliptin
+D0919,Levofloxacin,D0029,Albiglutide
+D0919,Levofloxacin,D0042,Alogliptin
+D0919,Levofloxacin,D0245,Canagliflozin
+D0919,Levofloxacin,D0418,Dapagliflozin
+D0919,Levofloxacin,D0565,Empagliflozin
+D0919,Levofloxacin,D0930,Linagliptin
+D0919,Levofloxacin,D0936,Liraglutide
+D0919,Levofloxacin,D1326,Pramlintide
+D0919,Levofloxacin,D1449,Saxagliptin
+D0919,Levofloxacin,D1477,Sitagliptin
+D0943,Lomefloxacin,D0029,Albiglutide
+D0943,Lomefloxacin,D0042,Alogliptin
+D0943,Lomefloxacin,D0245,Canagliflozin
+D0943,Lomefloxacin,D0418,Dapagliflozin
+D0943,Lomefloxacin,D0565,Empagliflozin
+D0943,Lomefloxacin,D0930,Linagliptin
+D0943,Lomefloxacin,D0936,Liraglutide
+D0943,Lomefloxacin,D0941,Lixisenatide
+D0943,Lomefloxacin,D1294,Pioglitazone
+D0943,Lomefloxacin,D1326,Pramlintide
+D0943,Lomefloxacin,D1449,Saxagliptin
+D0943,Lomefloxacin,D1477,Sitagliptin
+D1092,Moxifloxacin,D0009,Acarbose
+D1092,Moxifloxacin,D0029,Albiglutide
+D1092,Moxifloxacin,D0042,Alogliptin
+D1092,Moxifloxacin,D0245,Canagliflozin
+D1092,Moxifloxacin,D0565,Empagliflozin
+D1092,Moxifloxacin,D0930,Linagliptin
+D1092,Moxifloxacin,D0936,Liraglutide
+D1092,Moxifloxacin,D0941,Lixisenatide
+D1092,Moxifloxacin,D1064,Miglitol
+D1092,Moxifloxacin,D1326,Pramlintide
+D1092,Moxifloxacin,D1449,Saxagliptin
+D1092,Moxifloxacin,D1477,Sitagliptin
+D1102,Nalidixic acid,D0029,Albiglutide
+D1102,Nalidixic acid,D0042,Alogliptin
+D1102,Nalidixic acid,D0245,Canagliflozin
+D1102,Nalidixic acid,D0418,Dapagliflozin
+D1102,Nalidixic acid,D0565,Empagliflozin
+D1102,Nalidixic acid,D0930,Linagliptin
+D1102,Nalidixic acid,D0941,Lixisenatide
+D1102,Nalidixic acid,D1294,Pioglitazone
+D1102,Nalidixic acid,D1326,Pramlintide
+D1102,Nalidixic acid,D1449,Saxagliptin
+D1102,Nalidixic acid,D1477,Sitagliptin
+D1155,Norfloxacin,D0029,Albiglutide
+D1155,Norfloxacin,D0042,Alogliptin
+D1155,Norfloxacin,D0245,Canagliflozin
+D1155,Norfloxacin,D0418,Dapagliflozin
+D1155,Norfloxacin,D0565,Empagliflozin
+D1155,Norfloxacin,D0930,Linagliptin
+D1155,Norfloxacin,D0936,Liraglutide
+D1155,Norfloxacin,D0941,Lixisenatide
+D1155,Norfloxacin,D1326,Pramlintide
+D1155,Norfloxacin,D1449,Saxagliptin
+D1155,Norfloxacin,D1477,Sitagliptin
+D1165,Ofloxacin,D0029,Albiglutide
+D1165,Ofloxacin,D0042,Alogliptin
+D1165,Ofloxacin,D0245,Canagliflozin
+D1165,Ofloxacin,D0418,Dapagliflozin
+D1165,Ofloxacin,D0565,Empagliflozin
+D1165,Ofloxacin,D0930,Linagliptin
+D1165,Ofloxacin,D0936,Liraglutide
+D1165,Ofloxacin,D0941,Lixisenatide
+D1165,Ofloxacin,D1326,Pramlintide
+D1165,Ofloxacin,D1449,Saxagliptin
+D1165,Ofloxacin,D1477,Sitagliptin
+D1499,Sparfloxacin,D0029,Albiglutide
+D1499,Sparfloxacin,D0042,Alogliptin
+D1499,Sparfloxacin,D0245,Canagliflozin
+D1499,Sparfloxacin,D0418,Dapagliflozin
+D1499,Sparfloxacin,D0565,Empagliflozin
+D1499,Sparfloxacin,D0930,Linagliptin
+D1499,Sparfloxacin,D0936,Liraglutide
+D1499,Sparfloxacin,D0941,Lixisenatide
+D1499,Sparfloxacin,D1326,Pramlintide
+D1499,Sparfloxacin,D1449,Saxagliptin
+D1499,Sparfloxacin,D1477,Sitagliptin
+D1657,Trovafloxacin,D0029,Albiglutide
+D1657,Trovafloxacin,D0042,Alogliptin
+D1657,Trovafloxacin,D0245,Canagliflozin
+D1657,Trovafloxacin,D0418,Dapagliflozin
+D1657,Trovafloxacin,D0930,Linagliptin
+D1657,Trovafloxacin,D0936,Liraglutide
+D1657,Trovafloxacin,D1294,Pioglitazone
+D1657,Trovafloxacin,D1326,Pramlintide
+D1657,Trovafloxacin,D1449,Saxagliptin
+D1657,Trovafloxacin,D1477,Sitagliptin
+D1092,Moxifloxacin,D1429,Rosiglitazone
+D1429,Rosiglitazone,D1165,Ofloxacin
+D1294,Pioglitazone,D1165,Ofloxacin
+D1092,Moxifloxacin,D1015,Metformin
+D1015,Metformin,D0341,Ciprofloxacin
+D1092,Moxifloxacin,D1294,Pioglitazone
+D1429,Rosiglitazone,D0716,Gemifloxacin
+D0341,Ciprofloxacin,D1294,Pioglitazone
+D1015,Metformin,D1165,Ofloxacin
+D1015,Metformin,D1155,Norfloxacin
+D0009,Acarbose,D1165,Ofloxacin
+D0009,Acarbose,D0341,Ciprofloxacin
+D1155,Norfloxacin,D1294,Pioglitazone
+D1015,Metformin,D0716,Gemifloxacin
+D0345,Citalopram,D0601,Eslicarbazepine
+D0345,Citalopram,D1677,Valproic acid
+D0451,Desvenlafaxine,D0601,Eslicarbazepine
+D0539,Duloxetine,D0601,Eslicarbazepine
+D0539,Duloxetine,D1198,Oxcarbazepine
+D0599,Escitalopram,D0601,Eslicarbazepine
+D0676,Fluoxetine,D0601,Eslicarbazepine
+D0676,Fluoxetine,D1198,Oxcarbazepine
+D0687,Fluvoxamine,D0601,Eslicarbazepine
+D0687,Fluvoxamine,D1198,Oxcarbazepine
+D0687,Fluvoxamine,D1677,Valproic acid
+D0920,Levomilnacipran,D0601,Eslicarbazepine
+D1066,Milnacipran,D0601,Eslicarbazepine
+D1198,Oxcarbazepine,D0451,Desvenlafaxine
+D1229,Paroxetine,D0601,Eslicarbazepine
+D1461,Sertraline,D0601,Eslicarbazepine
+D1677,Valproic acid,D0451,Desvenlafaxine
+D1677,Valproic acid,D0539,Duloxetine
+D1677,Valproic acid,D0599,Escitalopram
+D1689,Venlafaxine,D0601,Eslicarbazepine
+D1696,Vilazodone,D0601,Eslicarbazepine
+D1708,Vortioxetine,D0601,Eslicarbazepine
+D1198,Oxcarbazepine,D0920,Levomilnacipran
+D1198,Oxcarbazepine,D1066,Milnacipran
+D1198,Oxcarbazepine,D1461,Sertraline
+D1198,Oxcarbazepine,D1696,Vilazodone
+D1198,Oxcarbazepine,D1708,Vortioxetine
+D1229,Paroxetine,D1198,Oxcarbazepine
+D1677,Valproic acid,D0920,Levomilnacipran
+D1677,Valproic acid,D1066,Milnacipran
+D1677,Valproic acid,D1229,Paroxetine
+D1677,Valproic acid,D1461,Sertraline
+D1677,Valproic acid,D1696,Vilazodone
+D1677,Valproic acid,D1708,Vortioxetine
+D1689,Venlafaxine,D1198,Oxcarbazepine
+D1689,Venlafaxine,D1677,Valproic acid
+D1015,Metformin,D0158,Bendroflumethiazide
+D1015,Metformin,D0166,Benzthiazide
+D1015,Metformin,D0321,Chlorothiazide
+D1015,Metformin,D0613,Etacrynic acid
+D1015,Metformin,D0775,Hydroflumethiazide
+D1015,Metformin,D1311,Polythiazide
+D1015,Metformin,D1633,Trichlormethiazide
+D1611,Torasemide,D1015,Metformin
+D1015,Metformin,D1501,Spironolactone
+D0326,Chlorthalidone,D1015,Metformin
+D1015,Metformin,D0771,Hydrochlorothiazide
+D1015,Metformin,D0798,Indapamide
+D1015,Metformin,D1048,Metolazone
+D1015,Metformin,D0217,Bumetanide
+D0319,Chloroprocaine,D1514,Sulfadoxine
+D1344,Procaine,D1514,Sulfadoxine
+D1344,Procaine,D1516,Sulfamethoxazole
+D1344,Procaine,D1517,Sulfasalazine
+D1513,Sulfadiazine,D0319,Chloroprocaine
+D1513,Sulfadiazine,D1344,Procaine
+D1513,Sulfadiazine,D1561,Tetracaine
+D1514,Sulfadoxine,D1561,Tetracaine
+D1516,Sulfamethoxazole,D0319,Chloroprocaine
+D1516,Sulfamethoxazole,D1561,Tetracaine
+D1517,Sulfasalazine,D0319,Chloroprocaine
+D1517,Sulfasalazine,D1561,Tetracaine
+D1017,Methadone,D0219,Buprenorphine

@@ -1,0 +1,38 @@
+--- MLP 模型训练报告 ---
+Wed Aug 13 05:11:26 2025
+...
+Epoch 1/20 | MLP F1: 0.8488
+Epoch 2/20 | MLP F1: 0.8931
+Epoch 3/20 | MLP F1: 0.9171
+Epoch 4/20 | MLP F1: 0.9349
+Epoch 5/20 | MLP F1: 0.9417
+Epoch 6/20 | MLP F1: 0.9487
+Epoch 7/20 | MLP F1: 0.9530
+Epoch 8/20 | MLP F1: 0.9559
+Epoch 9/20 | MLP F1: 0.9581
+Epoch 10/20 | MLP F1: 0.9610
+Epoch 11/20 | MLP F1: 0.9610
+Epoch 12/20 | MLP F1: 0.9629
+Epoch 13/20 | MLP F1: 0.9642
+Epoch 14/20 | MLP F1: 0.9638
+Epoch 15/20 | MLP F1: 0.9644
+Epoch 16/20 | MLP F1: 0.9642
+Epoch 17/20 | MLP F1: 0.9660
+Epoch 18/20 | MLP F1: 0.9666
+Epoch 19/20 | MLP F1: 0.9661
+Epoch 20/20 | MLP F1: 0.9676
+
+最终评估:
+                precision    recall  f1-score   support
+
+      additive       0.97      0.98      0.98     18942
+  antagonistic       0.98      0.95      0.97      2787
+no_interaction       0.96      0.94      0.95      9000
+
+      accuracy                           0.97     30729
+     macro avg       0.97      0.96      0.96     30729
+  weighted avg       0.97      0.97      0.97     30729
+
+[[18601    41   300]
+ [  104  2660    23]
+ [  503    23  8474]]

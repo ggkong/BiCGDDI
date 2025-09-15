@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/other model/digte2/report_CNN.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/digte2/report_GNN.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/digte2/report_GraphSAGE.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/digte2/report_MLP.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/digte2/report_RandomForest.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/digte2/report_SVM.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/digte2/report_Transformer.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductie_new_drug/report_CNN.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductie_new_drug/report_GNN.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductie_new_drug/report_GraphSAGE.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductie_new_drug/report_MLP.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductie_new_drug/report_RandomForest.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductie_new_drug/report_SVM.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductie_new_drug/report_Transformer.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductive_new_vs_old_drug/report_CNN.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductive_new_vs_old_drug/report_GNN.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductive_new_vs_old_drug/report_GraphSAGE.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductive_new_vs_old_drug/report_MLP.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductive_new_vs_old_drug/report_RandomForest.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductive_new_vs_old_drug/report_SVM.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/inductive_new_vs_old_drug/report_Transformer.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/report_CNN.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/report_GNN.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/report_GraphSAGE.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/report_MLP.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/report_RandomForest.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/report_SVM.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/other model/report_Transformer.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/train/old_drug_old_training_report.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/train/training_report.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/train/training_report_new_drug.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/train/training_report_new_drug_no_zero.txt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/train/training_report_new_drug_vs_old_drug.txt" charset="GBK" />
+  </component>
+</project>

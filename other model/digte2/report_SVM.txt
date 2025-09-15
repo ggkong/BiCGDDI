@@ -1,0 +1,19 @@
+--- SVM 模型评估报告 ---
+Wed Aug 13 05:08:13 2025
+
+分类报告:
+                precision    recall  f1-score   support
+
+      additive       0.91      0.97      0.94     18942
+  antagonistic       0.94      0.75      0.84      2787
+no_interaction       0.93      0.87      0.90      9000
+
+      accuracy                           0.92     30729
+     macro avg       0.93      0.86      0.89     30729
+  weighted avg       0.92      0.92      0.92     30729
+
+
+混淆矩阵:
+[[18289   100   553]
+ [  613  2095    79]
+ [ 1144    34  7822]]
